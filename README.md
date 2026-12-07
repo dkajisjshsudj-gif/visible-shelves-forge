@@ -1,10 +1,10 @@
-# Visible Shelves (可视化置物架)
+# Visible Shelves (可视化置物架) — Market & Traveler's Tavern Furniture
 
-A Minecraft Forge mod adding display storage and furniture for market and tavern builds.
+**Minecraft Java 1.20.1 · Forge 47+**
 
-## Download
+Adds display storage and furniture for market and Traveler's Tavern builds.
 
-Download `visible-shelves-forge-1.20.1-1.4.0-r19.jar` from the [1.4.0-r19 release](../../releases/tag/1.4.0-r19).
+[Download Visible Shelves 1.4.0-r19](https://github.com/dkajisjshsudj-gif/visible-shelves-forge/releases/tag/1.4.0-r19)
 
 ## Requirements
 
