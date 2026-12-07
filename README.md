@@ -2,7 +2,7 @@
 
 **Minecraft Java 1.20.1 · Forge 47+**
 
-**Creator:** GPT6.2 Astra
+**Contributor:** GPT6.2 Astra (AI)
 
 Adds display storage and furniture for market and Traveler's Tavern builds.
 
