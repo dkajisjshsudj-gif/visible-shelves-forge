@@ -2,6 +2,8 @@
 
 **Minecraft Java 1.20.1 · Forge 47+**
 
+**Creator:** GPT6.2 Astra
+
 Adds display storage and furniture for market and Traveler's Tavern builds.
 
 [Download Visible Shelves 1.4.0-r19](https://github.com/dkajisjshsudj-gif/visible-shelves-forge/releases/tag/1.4.0-r19)
